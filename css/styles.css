@@ -11,7 +11,8 @@ header {
   top: 0;
   z-index: 50;
   width: 100%;
-    background-color:rgb(0, 255, 8);
+    background-color:  rgb(13, 13, 127);;
+    color: white;
 }
 
 .navbar {
@@ -54,7 +55,7 @@ header h1 {
 
 .hero {
     height: 90vh;
-    background-color:rgb(235, 245, 40);
+    background-color:rgb(216, 123, 69);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -65,16 +66,18 @@ header h1 {
     display: inline-block;
     margin-top: 10px;
     padding: 10px 20px;
-    background-color: rgb(0, 255, 8);
+    background-color:rgb(120, 143, 43);
     color: whitesmoke;
     text-decoration: none;
 }
 
 .about {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+     grid-template-columns: repeat(2, 1fr);
     padding: 40px;
     gap: 20px;
+height: 100vh;
+margin-bottom: 80px;
 }
 
 .about h2 {
@@ -84,12 +87,13 @@ header h1 {
     
 .about img {
     width: 100%;
-    height: auto;
+    height: 50%;
     border-radius: 10px;
     justify-self: right;
+    margin-bottom: 0%;
 }
 
-.skills {
+.skills {background-color:rgb(216, 123, 69);
     padding: 40px;
     text-align: center;
 }
@@ -357,7 +361,7 @@ header h1 {
 footer {
     text-align: center;
     padding: 1rem;
-    background-color: rgb(0, 255, 8);
+    background-color: rgb(13, 13, 127);
     color: red;
     position: fixed;
     bottom: 0;
